@@ -86,4 +86,16 @@ p { font-size: 13px; color: rgba(255,255,255,0.6); }
 
 .dossier{
 
+.logo{
+    animation: battement 1s infinite;
+}
+
+@keyframes battement{
+    0%{ transform: scale (1); }
+    25%{ transform: scale(1.12);}
+    40%{ transform: scale(1);}
+    60%{ transform: scale(1.12);}
+    100%{ transform: scale(1);
+    100%
+}
 
