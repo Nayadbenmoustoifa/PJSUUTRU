@@ -9,12 +9,12 @@
   "orientation": "portrait",
   "icons": [
     {
-      "src": "SUUTRUU.jpeg",
+      "src": "Suutruu.jpeg",
       "sizes": "192x192",
       "type": "jpeg"
     },
     {
-      "src": "SUUTRUU.jpeg",
+      "src": "Suutruu.jpeg",
       "sizes": "512x512",
       "type": "jpeg"
     }
