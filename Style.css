@@ -4,12 +4,9 @@
     --card-border: rgba(255, 255, 255, 0.1);
     --text-color: #ffffff;
     --accent-color: #ff3b3b;
-    --hover-bg: rgba(255, 255, 255, 0.1);
     --font-main: 'Outfit', sans-serif;
 }
-
 * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-
 body {
     font-family: var(--font-main);
     background-color: var(--bg-color);
@@ -20,7 +17,7 @@ body {
     overflow-x: hidden; position: relative;
 }
 
-/* FOND - UNE SEULE FOIS */
+/* FOND */
 .background-animation {
     position: fixed; top: 0; left: 0;
     width: 100vw; height: 100vh; z-index: -1;
@@ -59,38 +56,34 @@ body {
 
 .profile-section { margin-bottom: 18px; }
 
-/* LOGO CARRÉ AVEC ANIMATION */
+/* LOGO */
 h1 img.logo {
     width: 140px; height: 140px;
-    object-fit: cover;
-    border-radius: 12px;
+    object-fit: cover; border-radius: 12px;
     display: block; margin: 0 auto;
     animation: pulseLogo 2s infinite;
+    cursor: pointer;
 }
 @keyframes pulseLogo {
     0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255,59,59,0.6); }
     50% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(255,59,59,0); }
     100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255,59,59,0); }
 }
-
 p { font-size: 13px; color: rgba(255,255,255,0.6); }
 
-/* DOSSIERS */
-.dossier { padding: 15px 0 5px; cursor: pointer; }
-.dossier h2 { font-size: 32px; }
-.links { display: flex; flex-direction: column; gap: 10px; max-height: 1000px; transition: 0.4s; }
-.links.hidden { max-height: 0; opacity: 0; pointer-events: none; }
-.hidden { display: none; }
-
-.link-item {
-    display: flex; align-items: center; gap: 10px;
-    background: rgba(255,255,255,0.05);
-    padding: 10px; border-radius: 10px;
-    text-decoration: none; color: white;
-    transition: all 0.3s ease;
+/* PROGRAMME - 3 DOSSIERS CÔTE À CÔTE */
+#foldersContainer{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 18px;
+  padding: 12px 8px;
+  margin-top: 15px;
 }
-.link-item:hover { background: rgba(255,255,255,0.1); transform: translateY(-2px); }
+#foldersContainer.hidden{ display: none; }
 
-footer { margin-top: 10px; font-size: 11px; opacity: 0.6; text-align: center; }
+.dossier{
 
 
