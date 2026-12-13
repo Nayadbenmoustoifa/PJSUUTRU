@@ -254,3 +254,13 @@ footer {
   50%{ transform: scale(1.05); box-shadow: 0 0 0 15px rgba(255,0,0,0); }
   100%{ transform: scale(1); box-shadow: 0 0 0 0 rgba(255,0,0,0); }
 }
+
+.profile-pic{
+  width: 140px !important;
+  height: 140px !important;
+  max-width: 140px !important;
+  object-fit: cover !important;
+  border-radius: 12px !important;
+  display: block !important;
+  margin: 0 auto !important;
+}
