@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -8,6 +9,7 @@
   <meta name="website-owner-id" content="NDBMKEUS">
   <title>Suutruu | Music Links</title>
 
+  <!-- Google Fonts -->
   <link rel="manifest" href="/manifest.json">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,6 +23,7 @@
 
   <main class="card">
     <div class="profile-section">
+      <!-- Bloc principal qui agit comme bouton -->
       <div class="image-wrapper" onclick="toggleFolders()">
         <img src="pus.png" alt="Mes Plateformes" class="profile-pic">
         <div class="pulse-ring"></div>
@@ -29,8 +32,9 @@
       <p>Artiste / Musicien</p>
     </div>
 
+    <!-- Conteneur des dossiers -->
     <div id="foldersContainer" class="hidden">
-      <!-- SUUTRUU -->
+      <!-- Dossier SUUTRUU -->
       <div class="dossier" onclick="toggleLinks('suutruuLinks')">
         <h2>SUUTRUU</h2>
         <p>Label/marque</p>
@@ -42,7 +46,8 @@
         <a href="https://www.tiktok.com/@suutruu" target="_blank" class="link-item">TikTok</a>
       </div>
 
-      <!-- NDB -->
+
+      <!-- Dossier NDB -->
       <div class="dossier" onclick="toggleLinks('ndbLinks')">
         <h2>NDB</h2>
         <p>chanteur</p>
@@ -52,9 +57,44 @@
         <a href="https://www.tiktok.com/@ndb_mks269" target="_blank" class="link-item">TikTok</a>
         <a href="https://www.youtube.com/@nayadbenm" target="_blank" class="link-item">YouTube</a>
       </div>
+     
+      <div class="logo-container">
 
-      <!-- BIZNO -->
+             <h2>BIZNO</h2>
+        <p>chanteur</p>
+      </div>
+      <div id="ndbLinks" class="links hidden">
+        <a href="http://www.tiktok.com/@bizno.universal" target="_blank" class="link-item">Audiomack</a>
+        <a href="https://www.youtube.com/@BIZNO269" target="_blank" class="link-item">YouTube</a>
+        <a href="https://www.instagram.com/bizno269" target="_blank" class="link-item">Instagram</a>
+        <a href="http://www.tiktok.com/@bizno.universal" target="_blank" class="link-item">TikTok</a>
 
+        
+      </div>
+     
+      <div class="logo-container">
+
+    </div>
+  </main>
+
+  <footer>
+    <p>Site créé par <strong>Nayad Ben Moustoifa</strong> &copy; 2026</p>
+  </footer>
+
+  <!-- Script -->
+  <script>
+    function toggleFolders() {
+      const folders = document.getElementById("foldersContainer");
+      folders.classList.toggle("hidden");
+    }
+
+    function toggleLinks(id) {
+      const block = document.getElementById(id);
+      block.classList.toggle("hidden");
+    }
+  </script>
+</body>
+</html>
 
 
 
